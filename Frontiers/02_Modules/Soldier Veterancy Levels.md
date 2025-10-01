@@ -1,0 +1,45 @@
+Soldiers have different training levels and it shows the military traditions present in a culture. This veterancy level serves more of the equipment and military training the country possesses. Reservists, mercenaries, international forces, and other distinctions can be put under these veterancy levels.
+
+## Mob
+
+Mobs are civilian units that were hastily armed with whatever items available to them: knives, pitchforks, wood, stones, and many others. They are poorly armed and have varying combat abilities, but they usually lean towards very low. These units are usually present when a settlement is being attacked and some of the civilians take up arms. Their experience can vary since they are not considered as a military organization. They lean more towards last-ditch effort units that, given enough time, can be hastily trained to perform the most basic of military tasks of holding positions and performing aggressive actions on a limited scale.
+
+The power of the mob does not rely on its military capability but its ability to gather up a lot of people given enough willingness. Mobs became instrumental in many revolutions around the world that resorted to non-violence or national-scale riots. Some units can still fall here performing guerilla warfare on untrained personnel performing misdirection, sabotage, or any form of resistance against an occupying armed force.
+
+## Militia
+
+Militia units are limitedly-trained units that maintains public order on settlements. They serve as patrols, guards, and help out civic duties like firefighting, apprehending criminals, maintaining public order, assists travelers, or mounts up defense in case the settlement is being attacked.
+
+Militia units are usually confined to the settlements they are in, and not used in any military campaigns outside their area. Despite their limited military campaigning ability, they are trained well enough to mount up some defense on settlements. As an alternative military units that presides over a settlement, they can be considered as the early forms of police force.
+
+Depending on the martial culture of a settlement, militia organization may be regarded as a stepping stone to the regular military, a conscription-based service, a volunteer force, or a defense force under the military. Varying training levels also exist on militia from basic drills and weapons training to more complex maneuvers and settlement defense. Militia units can be a full-time job or a part-time occupation depending on the culture. On remote settlements where raiders, barbarians, tribals, or wild animals attack settlements, militia may be the only type of defense available for the settlement. For large cities, they may also become the defacto peacekeeping and police force. On certain traditions and cultures, they might even be given training on humanitarian aid and emergency response like firefighting, flood relief, resettlements, among others.
+
+## Levy
+
+Levies are units that are usually conscripted or raised from the civilian population and armed by the country or state. They usually have some form of military background and have some knowledge on military formations and movements. Their seasonality wears off their martial tradition, but levying troops allow rulers to have a readily available manpower for their military campaigns. The difference of levies and militias is that levies are used for campaigning and not necessarily restricted to their region. Though their training and skill might be comparable to militias, their exposure to military campaigns and combat makes them slightly better in combat.
+
+Though levies have varying military background depending on the settlement that they come from, military organization and traditions can have differing take on this. In most cases they group similarly-cultured or levies from the same region under one military organization (a regiment or division) to ensure unit cohesion inside that unit. Once they are raised and are put on the field, they can have on-the-march trainings and drills in order to keep their military formations in proper shape.
+
+In some modern military traditions, mobilizations are a way to raise up civilians into soldiers and military formations in an organized manner. They can still be considered as levies as they are not full-time professional soldiers and usually termed as ‘conscripts’.
+
+## Regulars
+
+Regulars are units that are under some form of military organization with a strict training regiment mandated by the state, government, or other organizations. This is the traditional ‘soldier’ in many militaries where citizens enlist and train in. The regulars can vary from volunteer army rank-and-file to entire military races. They have a stricter military organization and can be considered as an national instrument for governments. Regulars are, true to their name, a more consistent army organization that does not wear off and a continuous organization where constant rank-and-file, officers, clerks, and equipment are continuously trained and updated. Their military organization allows them to have more standard operating procedures, doctrines, and equipment for their use.
+
+In general, this level of organization allows a decent level of military power being controlled but also require budgeting on a large scale to recruit and maintain a sizable force for this. Unlike levies which can be seasonal in nature, regulars are a professional fighting force that can be considered as a job for life given military traditions. Certain cultures have both levies and regulars to which levies can be promoted to regular units.
+
+In some modern military traditions, this is an important national instrument for most nations and states as this allows a consistent military presence that they can wield for national security, aggressive actions, or peacetime operations. This is also a form of power projection to other countries when stationed in embassies or leased lands, since they are more trained than an average levy.
+
+## Elites
+
+Elites are specialized forces to which their training differs depending on their specialization. In modern military traditions, this is where the “special operations groups” fall in, where they are given top-of-the-line training, equipment, organization, and doctrine. On pre-industrial organizations, these might be the more veteran units or ceremonial units with unique trainings and roles in the battlefield. They are either picked out from a regular unit and trained to be part of the elites, or certain races are only eligible to be part of this group due to their unique characteristics.
+
+In modern examples, groups like Delta Force, Spetsnaz, Commandos, and SEALS fall in this category. In pre-industrial examples, units like the the ninjas, knights, Swiss guards, berserkers, and scouts can fall under these due to their limited scope and great effectiveness on their roles.
+
+Given a military organization, elites can comprise up to us little as 1% of a military organization, but their roles allow them to conduct operations infeasible for a full military operation. Reconnaissance, sabotage, assassination, search and rescue, among many other clandestine operations an organization might require falls under the role of the elites. Some futuristic military organizations might delegate these roles to mythical levels where a singular unit is considered an elite; augmentations, technological attachments, doctrines, and support capabilities can enhance a single soldier into an elite. For advanced and wealthy nations, the line between regulars and elites can blur, especially for asymmetric warfare where small yet technologically advanced regular soldiers can perform roles similar if not exact to special forces or elites. A large distinguishing factor for the elite units is their prestige and close to mythical treatment for certain cultures.
+
+## Houseguard
+
+Houseguards have a primary role of defending heads of state, political leaders, or important government structures. They are not meant to be used in an offensive capacity in any way, but rather to defend and repel enemies that threaten what they are protecting. Castle guards, men in black, even the US Secret Service falls under this category. With their unique role, they have a special set of trainings of takedowns, de-escalation, emergency evacuations, and many others that allow them to perform their protection tasks.
+
+Their background can come from either veterans of the military, recruited from nobility, or volunteers, to which they are given proper training for their roles. The more modern the setting is, the more training and doctrine these units go into. Whereas traditional roles only needed to guard the castle or protecting the king, more modern roles require expertise in social cues, technology, social settings, among many other technical skills to fulfill their roles.

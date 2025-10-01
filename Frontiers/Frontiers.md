@@ -1,0 +1,7 @@
+Frontiers is an adaptation of the video game Rimworld into a tabletop roleplaying game. The life in this frontier world is harsh: sparse population, hostile men roaming the almost infinite wildlands, animals both friendly and dangerous, and rumors of an ancient civilization and its ruins around the world. Will you survive the frontier?
+
+This roleplaying game would try to be system-agnostic, but will mostly use SWADE as a system for the sake of giving values to certain mechanics. Due to the expansive universe of Rimworld, additional features will be put into **Modules**, which is certain mechanics and systems of the game the players might want to add without compromising their play.
+
+The game is a sandbox that revolves around adventure, exploration, and survival. Lack of huge centralized settlements means they will encounter small villages, frontier towns, abandoned settlements, or ancient ruins. Due to this, combat and exploration would be the prominent feature and mode of gameplay here: discovering new settlements, treasures, maybe even a passage out of this world.
+
+In time, this would be the basis for many of the campaigns in the future. Of course, there would be certain features added, removed, or revamped in order to fit the campaign. References to the original campaign of Frontiers would still be present to acknowledge the "one-universe" of the campaigns.
